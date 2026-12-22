@@ -579,7 +579,7 @@
         alt_plus_arrows: alt_plus_arrows {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&none>, <&macro_press>, <&mo 3 &kp LEFT_ALT>;
+            bindings = <&macro_press>, <&mo 3 &kp LEFT_ALT>;
 
             label = "ALT_PLUS_ARROWS";
         };
