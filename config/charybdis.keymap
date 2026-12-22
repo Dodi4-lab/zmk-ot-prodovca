@@ -272,7 +272,7 @@
 
         pixel_hunting {
             bindings = <&pixel_hunting>;
-            key-positions = <53 54>;
+            key-positions = <49 50>;
         };
     };
 
