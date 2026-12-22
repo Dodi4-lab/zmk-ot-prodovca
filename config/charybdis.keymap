@@ -599,7 +599,7 @@
             #binding-cells = <0>;
             bindings =
                 <&macro_press>,
-                <&mo 3>,
+                <&mo 4>,
                 <&macro_tap>,
                 <&kp KP_NUMLOCK>,
                 <&macro_pause_for_release>,
@@ -607,7 +607,7 @@
                 <&macro_tap>,
                 <&kp KP_NUMLOCK>,
                 <&macro_release>,
-                <&mo 3>;
+                <&mo 4>;
 
             label = "PIXEL_HUNTING";
         };
